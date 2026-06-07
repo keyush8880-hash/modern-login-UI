@@ -1,77 +1,88 @@
 <!DOCTYPE html>
-<html lang="english">   
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, scale=1.0">
-       <link href="./dist/output.css" rel="stylesheet">
-        <title>Sign up page</title>
-    </head>
-    <body>
- <div class="min-h-screen bg-black flex items-center justify-center overflow-hidden relative">
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./dist/output.css" rel="stylesheet">
+    <title>Sign Up Page</title>
+</head>
+
+<body>
+<div class="min-h-screen bg-black flex items-center justify-center overflow-hidden relative">
 
     <!-- Background Glow -->
-    <div class="absolute top-0 left-0 h-96 w-96 bg-purple-600 rounded-full blur-[150px] opacity-300"></div>
-    <div class="absolute bottom-0 right-0 h-96 w-96 bg-cyan-500 rounded-full blur-[150px] opacity-300"></div>
+    <div class="absolute top-0 left-0 h-96 w-96 bg-purple-600 rounded-full blur-[150px] opacity-40 animate-float-left"></div>
+
+    <div class="absolute bottom-0 left-0 h-96 w-96 bg-pink-500 rounded-full blur-[150px] opacity-30 animate-float-right"></div>
+
+    <div class="absolute bottom-0 right-0 h-96 w-96 bg-cyan-500 rounded-full blur-[200px] opacity-40 animate-float-right"></div>
+
+    <div class="absolute top-0 right-0 h-96 w-96 bg-blue-500 rounded-full blur-[150px] opacity-30 animate-float-left"></div>
 
     <!-- Card -->
     <div class="relative w-[420px]">
 
-        <!-- Gradient Border -->
-        <div class="absolute -inset-1 bg-gradient-to-r from-purple-500 via-pink-500 to-cyan-500 rounded-3xl blur opacity-70"></div>
+        <!-- Animated Gradient Border -->
+        <div class="absolute  rounded-3xl "></div>
 
-        <div class="relative bg-zinc-950 rounded-3xl p-8 border border-white/10">
+        <!-- Main Card -->
+        <!-- Card -->
+<div class="relative w-[420px] z-10">
 
-            <!-- Logo -->
-            <div class="flex justify-center mb-6">
-                
-            </div>
+    <!-- Animated Gradient Border -->
+    <div class="absolute "></div>
 
-            <h1 class="text-white text-4xl font-bold text-center">
-                Join Us
-            </h1>
+    <!-- Main Card -->
+    <div class="relative bg-zinc-950 rounded-3xl p-8 border border-white/10">
 
-            <p class="text-zinc-400 text-center mt-2 mb-8">
-                Build, create and connect.
-            </p>
+        <h1 class="text-white text-4xl font-bold text-center">
+            Join Us
+        </h1>
 
-            <div class="space-y-4">
+        <p class="text-zinc-400 text-center mt-2 mb-8">
+            Build, create and connect.
+        </p>
 
-                <button class="w-full flex items-center justify-center gap-3 bg-zinc-900 border border-zinc-800 py-4 rounded-2xl text-white hover:border-purple-500 hover:-translate-y-1 transition-all">
-                    <img src="./images/google.png" class="w-5 h-5">
-                    Continue with Google
-                </button>
+        <div class="space-y-4">
 
-                <button class="w-full flex items-center justify-center gap-3 bg-zinc-900 border border-zinc-800 py-4 rounded-2xl text-white hover:border-cyan-500 hover:-translate-y-1 transition-all">
-                    <img src="./images/facebook_3488302.png" class="w-5 h-5">
-                    Continue with Facebook
-                </button>
-
-                <button class="w-full flex items-center justify-center gap-3 bg-zinc-900 border border-zinc-800 py-4 rounded-2xl text-white hover:border-white hover:-translate-y-1 transition-all">
-                    <img src="./images/apple.png" class="w-5 h-5">
-                    Continue with Apple
-                </button>
-
-            </div>
-
-            <div class="flex items-center my-8">
-                <div class="flex-1 h-px bg-zinc-800"></div>
-                <span class="px-4 text-zinc-500">OR</span>
-                <div class="flex-1 h-px bg-zinc-800"></div>
-            </div>
-
-            <button class="w-full py-4 rounded-2xl text-white font-semibold bg-gradient-to-r from-purple-500 to-cyan-500 hover:scale-105 transition-all">
-                Continue with Email
+            <button class="w-full flex items-center justify-center gap-3 bg-zinc-800/70 border border-zinc-700 py-4 rounded-2xl text-white hover:border-purple-500 hover:-translate-y-1 transition-all duration-300">
+                <img src="./images/google.png" class="w-5 h-5">
+                Continue with Google
             </button>
 
-            <p class="text-center text-zinc-500 mt-6">
-                Already have an account?
-                <a href="#" class="text-white font-medium">
-                    Sign In
-                </a>
-            </p>
+            <button class="w-full flex items-center justify-center gap-3 bg-zinc-800/70 border border-zinc-700 py-4 rounded-2xl text-white hover:border-cyan-500 hover:-translate-y-1 transition-all duration-300">
+                <img src="./images/facebook_3488302.png" class="w-5 h-5">
+                Continue with Facebook
+            </button>
+
+            <button class="w-full flex items-center justify-center gap-3 bg-zinc-800/70 border border-zinc-700 py-4 rounded-2xl text-white hover:border-white hover:-translate-y-1 transition-all duration-300">
+                <img src="./images/apple.png" class="w-5 h-5">
+                Continue with Apple
+            </button>
 
         </div>
+
+        <div class="flex items-center my-8">
+            <div class="flex-1 h-px bg-zinc-700"></div>
+            <span class="px-4 text-zinc-500">OR</span>
+            <div class="flex-1 h-px bg-zinc-700"></div>
+        </div>
+
+        <button class="w-full py-4 rounded-2xl text-black text-lg font-bold bg-amber-50 hover:scale-105 transition-all duration-300 shadow-lg">
+            Continue with Email
+        </button>
+
+        <p class="text-center text-zinc-500 mt-6">
+            Already have an account?
+            <a href="#" class="text-cyan-400 hover:text-cyan-300 ml-1">
+                Sign In
+            </a>
+        </p>
+
     </div>
 </div>
-    </body>
+    </div>
+
+</div>
+</body>
 </html>
